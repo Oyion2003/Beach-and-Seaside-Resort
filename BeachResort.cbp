@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="BeachResort" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Release">
+				<Option output="bin/Release/BeachResort" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+			</Target>
+			<Target title="Debug">
+				<Option output="bin/Debug/BeachResort" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-std=c++11" />
+			<Add directory="include" />
+			<Add directory="compatibility" />
+		</Compiler>
+		<Linker>
+			<Add library="freeglut" />
+			<Add library="opengl32" />
+			<Add library="glu32" />
+		</Linker>
+		<Unit filename="include/activities.h" />
+		<Unit filename="include/arrival.h" />
+		<Unit filename="include/beach.h" />
+		<Unit filename="include/common.h" />
+		<Unit filename="include/fishing.h" />
+		<Unit filename="include/food.h" />
+		<Unit filename="include/interaction.h" />
+		<Unit filename="include/journey.h" />
+		<Unit filename="include/scene_manager.h" />
+		<Unit filename="include/sunset.h" />
+		<Unit filename="src/common.cpp" />
+		<Unit filename="src/main.cpp" />
+		<Unit filename="src/member1/arrival.cpp" />
+		<Unit filename="src/member1/journey.cpp" />
+		<Unit filename="src/member2/beach.cpp" />
+		<Unit filename="src/member2/fishing.cpp" />
+		<Unit filename="src/member3/activities.cpp" />
+		<Unit filename="src/member3/food.cpp" />
+		<Unit filename="src/member4/interaction.cpp" />
+		<Unit filename="src/member4/sunset.cpp" />
+		<Unit filename="src/scene_manager.cpp" />
+	</Project>
+</CodeBlocks_project_file>
